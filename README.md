@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [shotrig-cinema-ir](https://github.com/geegl/shotrig-cinema-ir): Open 8D Cinema IR schema, video-to-prompt Agent Skill, and zero-dependency 12-model AI video prompt compiler (Veo 3.1, Sora 2, Kling, Seedance, Wan 3.0, MiniMax H3, MAGI 2, Vidu, Grok, Runway)
 
 ### Product Usage
 
