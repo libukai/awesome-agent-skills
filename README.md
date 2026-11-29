@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [destiny-verify](https://github.com/karany97/destiny/tree/main/skills/destiny-verify): Zero-dependency 46-tool MIT Agent Skill auditing CI workflows, MCP configs, SBOM/VEX/SLSA manifests, PDFs, and Apple Silicon GGUF sizing offline
 
 ### Content Creation
 
