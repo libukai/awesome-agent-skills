@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [oursmeme](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills)：BNB Chain 永续合约市场行情查询与无签名交易构建技能，支持 0 手续费与低手续费双模式，内置 48 个非托管 MCP 工具
 
 
 ## 安全审查

@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [oursmeme](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills): Non-custodial BNB Chain perp market discovery and unsigned EVM calldata skills with 0-fee or low-fee mode across 48 MCP tools
 
 ## Security Audit
 
