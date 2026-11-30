@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [starveil-comic-skill](https://github.com/gdfsdjj145/starveil-comic-skill): 6 MIT comic & visual storytelling skills (5 offline: script-to-panels, git changelog 4-panel comics, 0..1 bubble QA repair, 6-lang translation, game cutscenes + optional zero-MCP CLI)
 
 ### Product Usage
 
