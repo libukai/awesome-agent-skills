@@ -251,6 +251,7 @@ gh skill publish                                 # 校验并发布技能
 -   [archify](https://github.com/tt-a1i/archify)：生成可验证、可导出的架构图与流程图
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：面向 CAD、CAE 与 CAM 的工程技能库
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：跨平台桌面应用的原生体验设计指南
+-   [cloud-gpu-agent-skills](https://github.com/lyrics0097/cloud-gpu-agent-skills)：双云端免费 GPU/TPU 算力自动调度技能包（Google Colab T4 16GB + Kaggle T4x2 32GB / TPU v5e-8）
 
 
 ### 内容创作
@@ -278,6 +279,8 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [stem-circuit-notes-skill](https://github.com/lyrics0097/stem-circuit-notes-skill)：理工科双语复习笔记技能，支持国标 GB/T 4728 与 IEEE 矢量 SVG 电路图、纯离线复习看板与确定性门禁校验
+-   [stem-lab-prep-guide-skill](https://github.com/lyrics0097/stem-lab-prep-guide-skill)：电子技术实体实验课前预习手册技能，支持电路测试点编号标注、示波器参考波形与可打印 A4 PDF 导出
 
 
 ## 安全审查

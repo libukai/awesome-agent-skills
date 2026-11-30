@@ -247,6 +247,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [archify](https://github.com/tt-a1i/archify)：検証・エクスポート可能なアーキテクチャ図とフロー図
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：CAD、CAE、CAM 向け Agent Skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：クロスプラットフォーム・デスクトップアプリのネイティブ体験設計
+-   [cloud-gpu-agent-skills](https://github.com/lyrics0097/cloud-gpu-agent-skills)：Google Colab T4 と Kaggle T4x2 / TPU v5e-8 へ計算タスクを自動振り分けする無料クラウド GPU 活用スキル集
 
 ### コンテンツ制作
 
@@ -273,6 +274,8 @@ gh skill publish                                 # Skill を検証して公開
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：YC の視点から様々な起業アドバイスを提供
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：マーケティング能力を強化
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)：研究者のスキルを向上
+-   [stem-circuit-notes-skill](https://github.com/lyrics0097/stem-circuit-notes-skill)：GB/T 4728・IEEE 準拠の SVG 回路図、オフライン復習ボード、決定論的検証スクリプトを備えた理系学習ノートスキル
+-   [stem-lab-prep-guide-skill](https://github.com/lyrics0097/stem-lab-prep-guide-skill)：電子回路実験の測定点マップ、オシロスコープ波形比較、印刷対応 A4 PDF マニュアルを生成する予習ガイドスキル
 
 ## セキュリティ監査
 

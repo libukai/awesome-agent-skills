@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [cloud-gpu-agent-skills](https://github.com/lyrics0097/cloud-gpu-agent-skills): Dual-cloud free GPU/TPU offload skills routing workloads across Google Colab T4 and Kaggle T4x2 / TPU v5e-8
 
 ### Content Creation
 
@@ -273,6 +274,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [stem-circuit-notes-skill](https://github.com/lyrics0097/stem-circuit-notes-skill): Bilingual STEM study notes with GB/T 4728 & IEEE/IEC SVG circuit schematics, static review boards, and offline quizzes
+-   [stem-lab-prep-guide-skill](https://github.com/lyrics0097/stem-lab-prep-guide-skill): Electronics benchtop lab prep manuals and print-ready A4 PDFs with numbered probe maps and oscilloscope waveforms
 
 ## Security Audit
 
