@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [stringers](https://github.com/komako-workshop/stringers): Indie mobile app toolbox with 204 real iOS UI styles (DESIGN.md), real-device paywall flows, 520K-app market MCP, and offline App Store preflight scanner
 
 ### Content Creation
 
