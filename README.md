@@ -247,6 +247,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [project-doctor](https://github.com/masboyalexandria/project-doctor): Diagnose why a project will not start — runtime vs engines pins, missing dependencies, .env key gaps, port conflicts — with the exact fix command per blocker
+-   [review-lite](https://github.com/masboyalexandria/review-lite): 60-second deterministic pre-review scan for secret patterns, empty catches, debug leftovers and missing tests, with a traffic-light report
 
 ### Content Creation
 
