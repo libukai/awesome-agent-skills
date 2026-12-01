@@ -250,6 +250,7 @@ gh skill publish                                 # Validate and publish a Skill
 
 ### Content Creation
 
+-   [AI-SEO-Agent](https://github.com/jeremy665/AI-SEO-Agent): 13 MIT SEO & AEO skills + hosted OAuth 2.1 MCP server for technical audits, Search Console quick wins, keyword volume, and CMS publishing
 -   [baoyu-skills](https://github.com/JimLiu/baoyu-skills): Baoyu's personal Skills collection, including WeChat article writing, PPT creation, etc.
 -   [libukai](https://github.com/shikaijiaoyu/awesome-agent-skills): Obsidian-related skill collection, tailored for Obsidian writing workflows
 -   [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill): Polished HTML slide-deck generation
