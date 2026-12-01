@@ -274,7 +274,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
 
--   [x402socks](https://github.com/X402Socks/skill): Instructions-only Agent Skill for authorized x402 USDC proxy egress: live catalog, explicit consent for exact payment terms including payTo, one live 402 match, local reusable-token handling, and SOCKS5 or HTTP CONNECT (TLS strongly advised, plaintext at operator risk) with no direct fallback.
+-   [x402socks](https://github.com/X402Socks/skill): Instructions-only Agent Skill for authorized x402 USDC proxy egress: live catalog, independently allowlisted `payTo`, mandatory external single-use approval verifier, one live 402 match, local reusable-token handling, and SOCKS5 or HTTP CONNECT (TLS strongly advised, plaintext at operator risk) with no direct fallback.
 
 ## Security Audit
 
