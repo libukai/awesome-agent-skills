@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [anime-shoushu-pv](https://github.com/saveacd/anime-shoushu-pv): Director-level 2D anime hand-drawn PV (二次元手书 / 有限动画 MV) skill with adaptive routing, Japanese Satsuei compositing, true 2.5D parallax, TPS + Verlet physics, and Anti-PPT QC
 
 ### Product Usage
 
