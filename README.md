@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [character-turnaround-skill](https://github.com/gdfsdjj145/character-turnaround-skill): 3 MIT character turnaround & AI video identity-lock skills (2 offline: orthographic sheet prompting + Kling/Seedance/H3/Vidu/Grok slot locking) plus Streamable HTTP MCP for 112 ready 19-image character packs
 
 ### Product Usage
 
