@@ -247,6 +247,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [yuanxing](https://github.com/JasperLin2333/yuanxing): Interactive AI prototyping workbench combining flow canvas, HTML prototypes, and PRD
+-   [context-continuity](https://github.com/JasperLin2333/context-continuity): Cross-agent, cross-session context handoff and single-source-of-truth governance
 
 ### Content Creation
 
