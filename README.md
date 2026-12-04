@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [tivrin-job-search](https://github.com/Tivrin/tivrin-claude-cursor-skills): Search 600,000+ live direct-employer jobs, benchmark stated salaries, and run ATS resume-to-JD matching via zero-auth MCP
 
 ## Security Audit
 
