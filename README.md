@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [easyeda-pro-production-skills](https://github.com/c123178/easyeda-pro-production-skills): Production-hardened EasyEDA Pro (JLCPCB EDA) PCB & schematic skills with live SMT stock checks, verified stackups, and zero-dep snapshot/diff/DRC CLI
 
 ### Content Creation
 
