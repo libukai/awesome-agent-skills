@@ -266,6 +266,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [wikidrive](https://github.com/wikidrive-app/wikidrive-mcp): Sync plain-text working rules and procedural playbooks across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI via MCP with `[SECRET]` masking and one-step undo
 
 ### Other Types
 
