@@ -271,6 +271,7 @@ gh skill publish                                 # 校验并发布技能
 -   [n8n](https://github.com/czlonkowski/n8n-skills)：创建 n8n 工作流
 -   [threejs](https://github.com/cloudai-x/threejs-skills)： 辅助开发 Three.js 项目
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage)：跨多种 Agent 管理本地 Skills
+-   [wikidrive](https://github.com/wikidrive-app/wikidrive-mcp)：通过 MCP 在 ChatGPT、Claude Code、Cursor、Codex 与 Gemini CLI 间同步纯文本工作规范与流程指南，支持 `[SECRET]` 自动脱敏与一步撤回
 
 ### 其他类型
 

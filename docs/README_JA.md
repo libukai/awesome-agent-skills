@@ -266,6 +266,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [n8n](https://github.com/czlonkowski/n8n-skills)：n8n ワークフローを作成
 -   [threejs](https://github.com/cloudai-x/threejs-skills)：Three.js プロジェクト開発を支援
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage)：複数の Agent ホスト間でローカル Skills を管理
+-   [wikidrive](https://github.com/wikidrive-app/wikidrive-mcp)：ChatGPT・Claude Code・Cursor・Codex・Gemini CLI 間でプレーンテキストの作業ルールと手順を MCP 経由で同期（`[SECRET]` 自動マスキング・1ステップ Undo 対応）
 
 ### その他
 
