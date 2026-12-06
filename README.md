@@ -317,6 +317,7 @@ For the complete workflow, see the official guides to [evaluating Skill output](
 - [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt): trajectory- and validation-driven text optimization
 - [alibaba/skill-up](https://github.com/alibaba/skill-up): evaluation and evolution tooling
 - [rpamis/comet](https://github.com/rpamis/comet): turn ideas into evaluated agent workflows
+- [skillland-io/skill-validator](https://github.com/skillland-io/skill-validator): structural lint for SKILL.md with each rule quoting the spec or vendor docs
 
 Existing research points to the same conclusion: a focused Skill with explicit acceptance criteria and continuous regression testing is usually more reliable than an all-encompassing knowledge bundle; an outdated or mismatched Skill can increase cost and even reduce success rates.
 
