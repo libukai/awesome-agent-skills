@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [agent-primitives (ap)](https://github.com/xgbtxy/ap): Pure-Rust CLI, 7 reusable Agent Skills (`atlas`, `baton`, `guard`, `probe`, `recall`, `sieve`, `splice`), and 37-tool Official MCP server for 10-language Tree-sitter AST editing, cross-contract security auditing, and FTS5 log compression
 
 ### Content Creation
 
