@@ -251,6 +251,7 @@ gh skill publish                                 # 校验并发布技能
 -   [archify](https://github.com/tt-a1i/archify)：生成可验证、可导出的架构图与流程图
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：面向 CAD、CAE 与 CAM 的工程技能库
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：跨平台桌面应用的原生体验设计指南
+-   [agent-primitives (ap)](https://github.com/xgbtxy/ap)：纯 Rust 单文件 CLI、7 个可复用 Agent Skills（`atlas`/`baton`/`guard`/`probe`/`recall`/`sieve`/`splice`）与 37 工具官方 MCP Server，支持 10 语言 Tree-sitter AST 编辑、跨合约安全审计与 FTS5 日志压缩
 
 
 ### 内容创作
