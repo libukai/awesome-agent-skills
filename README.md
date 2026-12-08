@@ -266,6 +266,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [thsfund](https://github.com/Hithink-Tech-Org/ThsFund-Skill): Official Tonghuashun iFund skill for mutual fund portfolio queries and rule-guarded trading
 
 ### Other Types
 

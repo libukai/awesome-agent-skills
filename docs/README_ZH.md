@@ -271,6 +271,7 @@ gh skill publish                                 # 校验并发布技能
 -   [n8n](https://github.com/czlonkowski/n8n-skills)：创建 n8n 工作流
 -   [threejs](https://github.com/cloudai-x/threejs-skills)： 辅助开发 Three.js 项目
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage)：跨多种 Agent 管理本地 Skills
+-   [thsfund](https://github.com/Hithink-Tech-Org/ThsFund-Skill)：同花顺爱基金官方场外基金持仓查询与限额申赎交易技能
 
 ### 其他类型
 
