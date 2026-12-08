@@ -266,6 +266,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [n8n](https://github.com/czlonkowski/n8n-skills)：n8n ワークフローを作成
 -   [threejs](https://github.com/cloudai-x/threejs-skills)：Three.js プロジェクト開発を支援
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage)：複数の Agent ホスト間でローカル Skills を管理
+-   [thsfund](https://github.com/Hithink-Tech-Org/ThsFund-Skill)：同花順愛基金（iFund）公式の投資信託ポートフォリオ照会・取引管理スキル
 
 ### その他
 
