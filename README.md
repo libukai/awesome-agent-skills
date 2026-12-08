@@ -282,6 +282,8 @@ Before installation, prefer official or trusted maintainers, inspect every file 
 
 For an initial scan, use [Cisco AI Defense Skill Scanner](https://github.com/cisco-ai-defense/skill-scanner) or [slowmist-agent-security](https://github.com/slowmist/slowmist-agent-security). Also see the provenance, skill-card, scanning, and signing model used by [NVIDIA Verified Skills](https://developer.nvidia.com/blog/nvidia-verified-agent-skills-provide-capability-governance-for-ai-agents/). Scanners are signals, not substitutes for review and isolation.
 
+For live remote MCP security & supply-chain checks (DNS/TLS, HTTP headers, npm/PyPI/GitHub audits), see [OLEG x402 Audit Tools](https://x402.fored.id/) (`https://x402.fored.id/mcp` — 61+ x402 Base USDC routes & 115+ MCP tools, free limited previews + pay-per-call full audits).
+
 ## Create Skills
 
 While you can directly install skills created by others through skill marketplaces, to improve skill fit and personalization, it is strongly recommended to create your own skills as needed, or fine-tune others' skills.
