@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [virlo-social-media-skills](https://github.com/Virlo-AI/social-media-skills): 17 Agent Skills for short-form social media research across TikTok, Instagram Reels, and YouTube Shorts (niche breakouts, trend radar, hook banks, sound scouting, scripts, and Meta Ad Library watch)
 
 ### Product Usage
 
