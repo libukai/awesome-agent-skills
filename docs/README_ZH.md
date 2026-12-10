@@ -263,6 +263,7 @@ gh skill publish                                 # 校验并发布技能
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill)： X 万粉大V 基于自己的推文制作的内容创作框架
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/)：从写作到发布的 AI 辅助公众号写作
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill)：把书、视频和播客蒸馏为可执行的 Agent Skills
+-   [ai-cinema-pipeline](https://github.com/Zq1641/ai-cinema-pipeline)：中英双语 AI 电影工业化制片流水线（11 门技能 + 17 个 Python 防穿帮校验脚本），生成好莱坞剧本、8 表总表、6/4 宫格资产卡、`@MAP`/`@ROUTE` 动线、Blender 预演与纯净视频词
 
 ### 产品使用
 

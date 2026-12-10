@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [ai-cinema-pipeline](https://github.com/Zq1641/ai-cinema-pipeline): End-to-end AI filmmaking studio (11 skills + 17 Python continuity validators, EN/中文) delivering Hollywood `.docx` screenplays, 8-sheet `.xlsx` workbooks, character cards, `@MAP`/`@ROUTE` blocking maps, Blender EEVEE previs, and pure raw video prompts
 
 ### Product Usage
 
