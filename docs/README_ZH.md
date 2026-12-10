@@ -251,6 +251,7 @@ gh skill publish                                 # 校验并发布技能
 -   [archify](https://github.com/tt-a1i/archify)：生成可验证、可导出的架构图与流程图
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：面向 CAD、CAE 与 CAM 的工程技能库
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：跨平台桌面应用的原生体验设计指南
+-   [design-review](https://github.com/michellusun/design-skills/tree/main/skills/design-review)：对照项目自己的设计规范审查界面，给出按优先级排好的修改建议
 
 
 ### 内容创作
@@ -278,6 +279,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [feedback-wrapped](https://github.com/michellusun/design-skills/tree/main/skills/feedback-wrapped)：把你和 AI 的聊天记录做成年度总结，看你是哪类人、口头禅、彩蛋和 AI 写给你的吐槽
 
 
 ## 安全审查
