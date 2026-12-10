@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [clearstream-agent-skills](https://github.com/clearstream-api/clearstream-agent-skills): Six pure-HTTP agent skills for SEC EDGAR XBRL/Form 4, technical SEO/GEO & llms.txt audits, YouTube transcripts/RAG, LinkedIn jobs & company enrichment, Google Ads spy, and Shopify store intel
 
 ## Security Audit
 
