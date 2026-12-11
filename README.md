@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [hardfence](https://github.com/mikaozhao-dot/hardfence): 5 zero-dependency Python 3.11+ deterministic guardrail skills (`token-autopsy`, `mcp-diet`, `egress-shield`, `atomic-edit-guard`, `slop-gate`) — snowball token forensics, 99.6% MCP schema folding proxy, Unicode stego & PII egress firewall, SHA-256 CAS edit locks, and 0-token AST anti-slop gate (`npx skills add mikaozhao-dot/hardfence`)
 
 ### Content Creation
 
