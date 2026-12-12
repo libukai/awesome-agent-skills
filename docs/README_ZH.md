@@ -245,6 +245,7 @@ gh skill publish                                 # 校验并发布技能
 
 ### 编程开发
 
+-   [mockatoo](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo)：在本地开发、CI 和 Playwright 中用模拟 OAuth 提供方测试登录，无需真实账号或验证码
 -   [superpowers](https://github.com/obra/superpowers)：涵盖完整编程项目工作流程
 -   [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)：前端设计技能
 -   [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)：更精致和个性化的 UI/UX 设计

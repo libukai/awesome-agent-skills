@@ -241,6 +241,7 @@ gh skill publish                                 # Validate and publish a Skill
 
 ### Programming & Development
 
+-   [mockatoo](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo): Test OAuth sign-in against a mock provider, without real accounts or CAPTCHAs
 -   [superpowers](https://github.com/obra/superpowers): Complete programming project workflow
 -   [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design): Frontend design skills
 -   [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): More refined and personalized UI/UX design
