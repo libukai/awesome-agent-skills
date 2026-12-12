@@ -241,6 +241,7 @@ gh skill publish                                 # Skill を検証して公開
 
 ### プログラミング開発
 
+-   [mockatoo](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo)：ローカル開発・CI・Playwright でモック OAuth プロバイダーを使ってログインをテスト。実アカウントや CAPTCHA は不要
 -   [superpowers](https://github.com/obra/superpowers)：完全なプログラミングプロジェクトワークフローをカバー
 -   [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)：フロントエンドデザインスキル
 -   [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)：より洗練されたパーソナライズされた UI/UX デザイン
