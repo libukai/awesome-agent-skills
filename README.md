@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [eu-einvoicing-en16931-compliance](https://github.com/usernamap/eu-b2b-compliance-mcp/tree/main/skills/eu-einvoicing-en16931-compliance): European B2B e-invoicing (Factur-X PDF/A-3, Peppol BIS 3.0, XRechnung 3.0, NLCIUS, Norway EHF 3.0), live EU VIES/INSEE KYB, and ISO 20022 SEPA XML compliance skill
 
 ## Security Audit
 
