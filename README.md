@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [mcp-ledger-blitz](https://github.com/FlicLabs/awesome-mcp-and-skills): Audit multi-client MCP/Skill manifests (`preflight_audit.py`) and distribute skills or MCP servers across 158 verified GitHub ledgers and 55 open-web directories
 
 ### Content Creation
 
