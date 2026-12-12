@@ -313,6 +313,7 @@ Skill evaluation has two dimensions. **`description` evaluation** checks whether
 For the complete workflow, see the official guides to [evaluating Skill output](https://agentskills.io/skill-creation/evaluating-skills) and [optimizing descriptions](https://agentskills.io/skill-creation/optimizing-descriptions).
 
 - [SkillsBench](https://www.skillsbench.ai/): cross-domain benchmark and leaderboard
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Agent skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) and Streamable HTTP MCP (`https://mcpmails.com/mcp`) for shipping real physical USPS mail (photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, EDDM) and managing custom-domain email with Stripe or HTTP x402 Base USDC.
 - [microsoft/waza](https://github.com/microsoft/waza): create, test, measure, and improve Skills
 - [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt): trajectory- and validation-driven text optimization
 - [alibaba/skill-up](https://github.com/alibaba/skill-up): evaluation and evolution tooling
