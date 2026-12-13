@@ -266,6 +266,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [clawcall](https://github.com/ClawCall-Dev/ClawCall/tree/master/skill): Place real US +1 phone calls, navigate IVR menus, wait on hold, and return transcripts via hosted OAuth MCP (`https://api.clawcall.dev/mcp`)
 
 ### Other Types
 
