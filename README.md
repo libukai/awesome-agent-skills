@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [mylastwill](https://github.com/FlicLabs/mylastwill-mcp/tree/main/skills/mylastwill): Free 501(c)(3) nonprofit Agent Skill and zero-auth MCP server for U.S. wills, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, and estate tax modeling
 
 ## Security Audit
 
