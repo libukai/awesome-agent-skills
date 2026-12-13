@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [business-agent-skills](https://github.com/incredible-one/business-agent-skills): 50 MIT-licensed SKILL.md business workflows for inbox, finance, sales, ops, HR, and founders with human approval gates
 
 ## Security Audit
 
