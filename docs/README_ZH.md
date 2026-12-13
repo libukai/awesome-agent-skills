@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [mylastwill](https://github.com/FlicLabs/mylastwill-mcp/tree/main/skills/mylastwill)：免费 501(c)(3) 非营利组织 Agent Skill 与免鉴权 MCP 服务器，支持美国遗嘱与补充遗嘱起草、50 州签署/遗嘱认证/无遗嘱继承规则、IRS 慈善机构 EIN 查询与遗产税测算
 
 
 ## 安全审查

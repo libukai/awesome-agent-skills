@@ -273,6 +273,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：YC の視点から様々な起業アドバイスを提供
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：マーケティング能力を強化
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)：研究者のスキルを向上
+-   [mylastwill](https://github.com/FlicLabs/mylastwill-mcp/tree/main/skills/mylastwill)：無料の 501(c)(3) 非営利 Agent Skill・認証不要 MCP サーバー。米国遺言書・補足書作成、50 州の署名・検認・法定相続ルール、IRS 慈善団体 EIN 検索、遺産税試算に対応
 
 ## セキュリティ監査
 
