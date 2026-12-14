@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [kugu-screenshots](https://github.com/kugu-ai/kugu-cli/tree/main/skills/kugu-screenshots): Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures via CLI or MCP
 
 ### Product Usage
 
