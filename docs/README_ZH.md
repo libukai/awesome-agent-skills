@@ -251,6 +251,7 @@ gh skill publish                                 # 校验并发布技能
 -   [archify](https://github.com/tt-a1i/archify)：生成可验证、可导出的架构图与流程图
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：面向 CAD、CAE 与 CAM 的工程技能库
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：跨平台桌面应用的原生体验设计指南
+-   [holosol-skills](https://github.com/staccDOTsol/holosol-skills)：Holosol 官方 Agent Skills 集合（MIT），含 4 个 `SKILL.md` 技能与 Dify/n8n/OpenClaw MCP 配置，支持免 API Key 接入 Solana 与 13 条 EVM 主网 JSON-RPC 及 x402 v2
 
 
 ### 内容创作
