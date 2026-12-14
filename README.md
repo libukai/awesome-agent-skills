@@ -265,6 +265,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [notebooklm](https://github.com/teng-lin/notebooklm-py): Control NotebookLM
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
+-   [paprika3d](https://github.com/Keeno-Corp/paprika3d): Build and playtest Three.js games with agent skills and an MCP server
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
 
 ### Other Types
