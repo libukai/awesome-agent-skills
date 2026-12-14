@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [inkstub](https://github.com/inkstub-app/inkstub-skills)：烂笔头，agent 干活时自己把决策、发现、待办、教训加密记到链上，网页随时翻；纯 Python，支持 Claude Code、Codex、Antigravity
 
 
 ## 安全审查
