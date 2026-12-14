@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [inkstub](https://github.com/inkstub-app/inkstub-skills): The agent logs its own decisions, findings, todos and lessons as an encrypted project record on chain; pure Python, works with Claude Code, Codex and Antigravity
 
 ## Security Audit
 
