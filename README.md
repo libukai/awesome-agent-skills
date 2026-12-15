@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [rewarx-studio-skills](https://github.com/rewarxstudio/rewarxstudio.github.io/tree/main/skills): 12 official e-commerce visual production Skills (4K product photography, #FFFFFF Amazon cutouts, Shopify catalogs, ghost mannequin, virtual try-on & packaging mockups) via Rewarx Remote MCP
 
 ### Product Usage
 
