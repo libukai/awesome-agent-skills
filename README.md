@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [gxp-agent-skills](https://github.com/opvia/gxp-agent-skills): 20 open-source FDA, EU/UK GMP, and pharma data science skills (Form 483, QMSR, 510(k), PMA, CRL, eDHR, CPV SPC, Annex 22 AI) by [Seal](https://seal.run), the AI-native GxP platform
 
 ## Security Audit
 

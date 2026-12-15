@@ -273,6 +273,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：YC の視点から様々な起業アドバイスを提供
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：マーケティング能力を強化
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)：研究者のスキルを向上
+-   [gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)：AI-native GxP プラットフォーム [Seal](https://seal.run) による 20 個のオープンソース FDA・EU/UK GMP・製薬データサイエンススキル（Form 483、QMSR、510(k)、PMA、CRL、eDHR、CPV SPC、Annex 22 AI）
 
 ## セキュリティ監査
 

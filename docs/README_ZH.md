@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)：由 AI-native GxP 平台 [Seal](https://seal.run) 开源的 20 个 FDA、欧盟/英国 GMP 与制药数据科学技能（Form 483、QMSR、510(k)、PMA、CRL、eDHR、CPV SPC、Annex 22 AI）
 
 
 ## 安全审查
