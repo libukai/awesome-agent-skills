@@ -317,6 +317,7 @@ For the complete workflow, see the official guides to [evaluating Skill output](
 - [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt): trajectory- and validation-driven text optimization
 - [alibaba/skill-up](https://github.com/alibaba/skill-up): evaluation and evolution tooling
 - [rpamis/comet](https://github.com/rpamis/comet): turn ideas into evaluated agent workflows
+- [Teleion Org Brain](https://app.teleionlabs.com/mcp/v1) - Revision-locked Org Brain MCP server (OAuth 2.1 + PKCE, 3.9 KB schema, `-96.6%` prompt tokens, automatic `HOLD_PENDING_DRAFT` safety gate) with MIT multi-host plugin ([repo](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin)).
 
 Existing research points to the same conclusion: a focused Skill with explicit acceptance criteria and continuous regression testing is usually more reliable than an all-encompassing knowledge bundle; an outdated or mismatched Skill can increase cost and even reduce success rates.
 
