@@ -258,6 +258,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [video-editing-system](https://github.com/diaryofamademan/skills/tree/main/video-editing-system): Edit talking-head video in three stages, gated by deterministic checks and layered model review
+-   [youtube-thumbnail-system](https://github.com/diaryofamademan/skills/tree/main/youtube-thumbnail-system): Design and score YouTube thumbnails with the one-person-one-object-one-text formula
 
 ### Product Usage
 
