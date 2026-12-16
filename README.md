@@ -11,6 +11,7 @@
     <a href="https://awesome.re">
       <img src="https://awesome.re/badge.svg" alt="Awesome" />
     </a>
+    - [fonecc/skill-trigger](https://github.com/fonecc/skill-trigger): zero-dependency CLI to lint SKILL.md, audit token budgets, and evaluate multi-skill trigger collisions
     <a href="https://makeapullrequest.com">
       <img src="https://img.shields.io/badge/Issues-welcome-brightgreen.svg?style=flat-square" alt="Issues Welcome" />
     </a>
