@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [agent-team-skills](https://github.com/zorizavod/agent-team-skills): Five MIT-licensed Agent Skills for PR code review gates, release preflight, production 5xx triage, Russian SEO/GEO (`llms.txt`) audits, and Telegram bot QA
 
 ### Content Creation
 
