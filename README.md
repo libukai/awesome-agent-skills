@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [daily-100-fund](https://github.com/cp3hxc/daily-100-fund): Zero-dependency mutual fund DCA agent skill with deterministic valuation rules, dry-run safety defaults, and a live dashboard
 
 ## Security Audit
 
