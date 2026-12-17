@@ -273,6 +273,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：YC の視点から様々な起業アドバイスを提供
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：マーケティング能力を強化
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)：研究者のスキルを向上
+-   [softos](https://github.com/theguysaccount/softos)：ローカルのファクト記憶、機密/PII マスキング、暗号化 P2P スレッド同期（ローカル Python 3.11+ CLI が必要）
 
 ## セキュリティ監査
 

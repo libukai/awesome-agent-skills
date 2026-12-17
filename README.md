@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [softos](https://github.com/theguysaccount/softos): Local fact memory, secret/PII redaction, and encrypted P2P agent thread sync (requires local Python 3.11+ CLI)
 
 ## Security Audit
 
