@@ -264,6 +264,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [wps](https://github.com/wpsnote/wpsnote-skills): Control WPS office software
 -   [notebooklm](https://github.com/teng-lin/notebooklm-py): Control NotebookLM
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
+-   [dify-skills](https://github.com/kabishou11/dify-skills): 运维自托管 Dify——登录/CSRF/插件离线安装/画布 DSL/知识库/compose 调优/排障矩阵/升级阶梯，15 个 runbook 型技能，跟踪到 Dify 1.21
+
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
 
