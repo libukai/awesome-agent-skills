@@ -273,6 +273,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：YC の視点から様々な起業アドバイスを提供
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：マーケティング能力を強化
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)：研究者のスキルを向上
+-   [giftanalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)：リモート MCP / HTTP x402 で公開 SNS プロフィールを分析し、予算と配送期限内で eBay・Etsy・Amazon・Open Library の購入可能なギフトを提案
 
 ## セキュリティ監査
 

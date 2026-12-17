@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [giftanalyzer](https://github.com/theguysaccount/giftanalyzer-mcp): Analyze public social profiles and curate real shoppable gifts across eBay, Etsy, Amazon, and Open Library via remote MCP / HTTP x402
 
 ## Security Audit
 
