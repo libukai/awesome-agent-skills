@@ -247,6 +247,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [archify](https://github.com/tt-a1i/archify)：検証・エクスポート可能なアーキテクチャ図とフロー図
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：CAD、CAE、CAM 向け Agent Skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：クロスプラットフォーム・デスクトップアプリのネイティブ体験設計
+-   [bullmodel-api-router](https://github.com/BullModel/bullmodel-skills/tree/main/skills/bullmodel-api-router)：API キー不要で 240 以上の LLM のリアルタイム価格比較・$1 トークン予算計算・Claude Code / Codex / OpenCode 接続設定を生成
 
 ### コンテンツ制作
 
