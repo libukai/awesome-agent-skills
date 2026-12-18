@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [geminilaunch-publish](https://github.com/FlicLabs/agent-skills/tree/main/skills/geminilaunch-publish): Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs via GeminiLaunch's OAuth 2.1 MCP server (free tier: 3 sites, 20 publishes/day)
 
 ### Content Creation
 

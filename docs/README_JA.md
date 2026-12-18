@@ -247,6 +247,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [archify](https://github.com/tt-a1i/archify)：検証・エクスポート可能なアーキテクチャ図とフロー図
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：CAD、CAE、CAM 向け Agent Skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：クロスプラットフォーム・デスクトップアプリのネイティブ体験設計
+-   [geminilaunch-publish](https://github.com/FlicLabs/agent-skills/tree/main/skills/geminilaunch-publish)：GeminiLaunch の OAuth 2.1 MCP サーバー経由で HTML・React (JSX)・静的 ZIP サイトを HTTPS URL に直接公開（無料プラン：3 サイト、1 日 20 回公開）
 
 ### コンテンツ制作
 
