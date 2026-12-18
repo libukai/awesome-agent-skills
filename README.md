@@ -248,7 +248,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
 -   [shipkit-skills](https://github.com/Meartoen/shipkit-skills): Repository health audits, PR preflight checks, and changelog generation backed by zero-dependency Python scripts
--   
+
 ### Content Creation
 
 -   [baoyu-skills](https://github.com/JimLiu/baoyu-skills): Baoyu's personal Skills collection, including WeChat article writing, PPT creation, etc.
