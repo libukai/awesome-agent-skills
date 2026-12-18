@@ -251,6 +251,7 @@ gh skill publish                                 # 校验并发布技能
 -   [archify](https://github.com/tt-a1i/archify)：生成可验证、可导出的架构图与流程图
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：面向 CAD、CAE 与 CAM 的工程技能库
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：跨平台桌面应用的原生体验设计指南
+-   [bullmodel-api-router](https://github.com/BullModel/bullmodel-skills/tree/main/skills/bullmodel-api-router)：免 Key 实时比价 240+ 主流大模型费率、$1 前缀缓存 Token 预算估算及 Claude Code / Codex / OpenCode 一键接入配置
 
 
 ### 内容创作
