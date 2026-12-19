@@ -252,6 +252,7 @@ gh skill publish                                 # Validate and publish a Skill
 
 -   [baoyu-skills](https://github.com/JimLiu/baoyu-skills): Baoyu's personal Skills collection, including WeChat article writing, PPT creation, etc.
 -   [libukai](https://github.com/shikaijiaoyu/awesome-agent-skills): Obsidian-related skill collection, tailored for Obsidian writing workflows
+-   [youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills)：通过 getyoutubetranscript.com 免费 API 获取 YouTube 字幕、搜索视频/频道、浏览频道并提取播放列表，同时也提供 MCP 服务
 -   [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill): Polished HTML slide-deck generation
 -   [cclank](https://github.com/cclank/news-aggregator-skill): Automatically fetch and summarize the latest news in specified domains
 -   [huangserva](https://github.com/huangserva/skill-prompt-generator): Generate and optimize AI portrait text-to-image prompts
