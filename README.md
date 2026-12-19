@@ -235,6 +235,11 @@ gh skill publish                                 # Validate and publish a Skill
 <td><a href="https://github.com/larksuite/cli">lark</a></td>
 <td></td>
 </tr>
+<tr><th colspan="5">🧠 Coding Agent Memory &amp; Code Context</th></tr>
+<tr>
+<td><a href="https://github.com/ClickHouse/loom/tree/main/skills">ClickHouse Loom</a></td>
+<td></td><td></td><td></td><td></td>
+</tr>
 </table>
 
 ## Featured Skills
