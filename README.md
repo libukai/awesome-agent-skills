@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [freepost](https://github.com/Youhai020616/freepost-agent): Social media drafting, rule validation, scheduling, comment triage, analytics, and read-only warm-up across 22 Chinese and global platforms (paired with 24-tool MCP & CLI)
 
 ### Product Usage
 
