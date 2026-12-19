@@ -107,6 +107,8 @@ Use the [skillsmp](https://skillsmp.com/zh) marketplace to discover Skill projec
 
 You can also use Vercel's [skills.sh](https://skills.sh/) leaderboard to intuitively view the most popular Skills repositories and individual Skill usage.
 
+[Iconik AI](https://www.iconikai.com/skills) is a registry of versioned Skills: each published version is scanned and tested, and Skills install into Claude Code, Codex, Cursor and Gemini CLI over MCP.
+
 For a specific Skill, use the `npx skills` command-line tool to quickly discover, add, and manage it. For detailed parameters, see [vercel-labs/skills](https://github.com/vercel-labs/skills).
 
 ```bash
