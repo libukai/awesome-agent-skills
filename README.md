@@ -274,6 +274,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
 
+-   [alphasift](https://github.com/ZhuLinsen/alphasift): Multi-market read-only stock screening skill (CN/US/HK/JP/KR/TW/IN) with 12 YAML strategies, 15 STDIO MCP tools, and public T+N paper tracking
+
 ## Security Audit
 
 Skills are not passive documentation: descriptions influence discovery, instructions change agent behavior, and scripts may access files, networks, credentials, and external accounts. Review six layers of risk: provenance, content, dependencies, permissions, runtime, and updates.
