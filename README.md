@@ -273,6 +273,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [pasal-id-mcp](https://github.com/Aturio/pasal-id-mcp): Legal research, citation verification, amendment tracking, and Constitutional Court decision lookup for Indonesian law (backed by live remote MCP at pasal.id)
+-   [aturio-readers](https://github.com/Aturio/aturio-readers): Multi-jurisdiction legal research, citation verification, and judgment lookup skills for Singapore (Laws.sg), Malaysia (MyLaw.my), Brunei (BruneiLaws), and Sri Lanka (SriLaws)
 
 ## Security Audit
 
