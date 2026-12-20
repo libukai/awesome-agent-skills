@@ -107,6 +107,8 @@ Use the [skillsmp](https://skillsmp.com/zh) marketplace to discover Skill projec
 
 You can also use Vercel's [skills.sh](https://skills.sh/) leaderboard to intuitively view the most popular Skills repositories and individual Skill usage.
 
+For Chinese-language discovery, [Skills Store](https://skillstore.fyi) lists agent skills that each have 1,000+ GitHub stars (696 as of 2026-12-20) with Chinese introductions, rankings, categories, and copy-paste install prompts, refreshed weekly.
+
 For a specific Skill, use the `npx skills` command-line tool to quickly discover, add, and manage it. For detailed parameters, see [vercel-labs/skills](https://github.com/vercel-labs/skills).
 
 ```bash

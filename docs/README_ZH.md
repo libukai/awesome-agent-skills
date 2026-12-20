@@ -110,6 +110,8 @@ Skill 可以在 Claude 和 ChatGPT 这类 GUI App 中使用，也可以在 Curso
 
 可辅助使用 Vercel 出品的 [skills.sh](https://skills.sh/) 排行榜，直观查看当前最受欢迎的 Skills 仓库和单个 Skill 的使用情况。
 
+中文用户也可以用 [Skills Store](https://skillstore.fyi)：收录 GitHub 1000 星以上的 Agent Skills（截至 2026-12-20 共 696 个），全中文介绍，带排行榜、分类搜索和可复制的安装提示词，每周更新。
+
 对于特定的 Skill，使用 `npx skills` 命令行工具可快速发现、添加和管理 Skill，具体参数详见 [vercel-labs/skills](https://github.com/vercel-labs/skills)。
 
 ```bash
