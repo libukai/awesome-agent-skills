@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [traxy](https://github.com/traxy-ai/traxy-plugin): AI GTM engine for B2B teams with an agent skill plugin and hosted Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`, OAuth) to find B2B leads, run ICP prospecting MCP workflows, and automate LinkedIn and email outbound
 
 ## Security Audit
 
