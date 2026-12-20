@@ -219,7 +219,7 @@ gh skill publish                                 # 校验并发布技能
 </tr>
 <tr>
 <td><a href="https://github.com/greensock/gsap-skills">gsap</a></td>
-<td></td>
+<td><a href="https://github.com/alex09x/prod-code/tree/main/editors/pi/skills/prod-code">prod-code</a></td>
 <td></td>
 <td></td>
 <td></td>
