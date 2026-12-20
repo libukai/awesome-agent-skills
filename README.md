@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+- [seed-audio-ai](https://github.com/1sadjlk/seed-audio-ai-mcp) - Search 153 verified CC0-1.0 real field recordings and fetch audio preview URLs via the zero-auth Seed Audio AI remote MCP server.
 
 ### Product Usage
 
