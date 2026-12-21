@@ -247,6 +247,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [archify](https://github.com/tt-a1i/archify)：検証・エクスポート可能なアーキテクチャ図とフロー図
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：CAD、CAE、CAM 向け Agent Skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：クロスプラットフォーム・デスクトップアプリのネイティブ体験設計
+-   [ZeroBloat](https://github.com/Etan330/ZeroBloat)：40以上のAIコーディングツール横断でスキル・ルールを診断・整理・同期するゼロ依存の読み取り専用スキャナー＆Agent Skill
 
 ### コンテンツ制作
 

@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [ZeroBloat](https://github.com/Etan330/ZeroBloat): Zero-dependency read-only scanner and Agent Skill for auditing, slimming, and syncing rules/skills across 40+ AI coding tools
 
 ### Content Creation
 
