@@ -327,3 +327,8 @@ Existing research points to the same conclusion: a focused Skill with explicit a
 ## Project History
 
 [![](assets/media/20260805233809.png)](https://www.star-history.com/?repos=shikaijiaoyu%2Fawesome-agent-skills&type=date&legend=top-left)
+- [reelpack](https://github.com/chaladshop/reelpack) - Local-first FFmpeg short-video packager CLI, Agent Skill & stdio MCP server.
+- [mcp-doctor](https://github.com/chaladshop/mcp-doctor) - Zero-dependency stdio MCP health auditor, latency benchmarker & Glama readiness scorer.
+- [llm-budget-guard](https://github.com/chaladshop/llm-budget-guard) - Fail-closed LLM spend guard & OpenAI-compatible endpoint probe.
+- [llms-txt-gen](https://github.com/chaladshop/llms-txt-gen) - `llms.txt` generator & live 0-100 AEO readiness auditor.
+- [skill-lint](https://github.com/chaladshop/skill-lint) - `SKILL.md` frontmatter, multi-agent plugin manifest & prompt-injection safety linter.
