@@ -274,6 +274,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
 
+
+- [ai-tutor](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor): Plan source-grounded study sessions and quizzes with table-driven permissions
 ## Security Audit
 
 Skills are not passive documentation: descriptions influence discovery, instructions change agent behavior, and scripts may access files, networks, credentials, and external accounts. Review six layers of risk: provenance, content, dependencies, permissions, runtime, and updates.
