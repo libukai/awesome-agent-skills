@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [bebee-jobs-salaries](https://github.com/jcamara-oink/bebee-mcp-docs/tree/main/skills/bebee-jobs-salaries): Query salary benchmarks, city purchasing power, skill premiums, and job search links across 99 countries via read-only remote MCP (no API key required)
 
 ## Security Audit
 
