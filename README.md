@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [drawio-diagram-builder](https://github.com/Will-hxw/drawio-diagram-builder): Design publication-grade, natively editable .drawio scientific figures from paper drafts and equations with offline 3x PNG, cropped LaTeX PDF, and SVG export
 
 ### Product Usage
 
