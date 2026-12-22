@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [looki-vlog-kit](https://github.com/Elsa-is-My-Muse/looki-vlog-kit): Turn a day of Looki wearable lifelog moments into a narrated daily vlog (16:9/9:16, TTS subtitles, music) and a Markdown diary; agent skill + local scripts
 
 ### Product Usage
 
