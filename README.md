@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [videobgremover](https://github.com/1sadjlk/videobgremover-mcp): Plan AI video background removal, browser-local green screen keying, transparent WebM alpha checks, and AI privacy blur via zero-auth remote MCP
 
 ### Product Usage
 
