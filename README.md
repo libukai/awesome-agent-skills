@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [admuse](https://github.com/Tencent/Admuse): Tencent's open-source ad-creation skill pack — turn a product image into a high-performing ad video with your agent (123 samples, 119 personas, 80+ effects)
 
 ### Product Usage
 
