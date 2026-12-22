@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [session2skill](https://github.com/jaychouya/Session2Skill): Zero-dependency CLI + MCP engine that distills Claude Code / Cursor (`state.vscdb`) debugging sessions into deduplicated, secret-redacted `SKILL.md` playbooks
 
 ### Content Creation
 
