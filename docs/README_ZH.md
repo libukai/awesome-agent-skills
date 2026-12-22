@@ -219,7 +219,7 @@ gh skill publish                                 # 校验并发布技能
 </tr>
 <tr>
 <td><a href="https://github.com/greensock/gsap-skills">gsap</a></td>
-<td></td>
+<td><a href="https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/main/mcp/skills">tinyfish</a></td>
 <td></td>
 <td></td>
 <td></td>
