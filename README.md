@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [half-and-half](https://github.com/1sadjlk/half-and-half-mcp): Pull 5-language blind split-canvas drawing prompts, browse 16 exquisite corpse examples, and plan collaborative drawing icebreakers
 
 ## Security Audit
 
