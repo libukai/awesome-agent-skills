@@ -250,6 +250,7 @@ gh skill publish                                 # Validate and publish a Skill
 
 ### Content Creation
 
+- **[A1 Lane Social Publishing Skills](https://github.com/a1lane/a1lane-mcp/tree/main/skills)** - Seven installable workflow skills for drafting, scheduling, cross-posting videos, client approvals, and post-publish delivery receipt checks across 12 platforms, plus 6 community connectors ([docs](https://docs.a1lane.ai/mcp/overview)).
 -   [baoyu-skills](https://github.com/JimLiu/baoyu-skills): Baoyu's personal Skills collection, including WeChat article writing, PPT creation, etc.
 -   [libukai](https://github.com/shikaijiaoyu/awesome-agent-skills): Obsidian-related skill collection, tailored for Obsidian writing workflows
 -   [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill): Polished HTML slide-deck generation
