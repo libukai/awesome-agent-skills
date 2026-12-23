@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [spork-run](https://github.com/spork-run/spork-plugin): Five web and media workflow skills (web-to-Markdown RAG, HTML-to-PDF invoices, e-commerce product photos, Whisper SRT subtitles, and core MCP/REST setup)
 
 ### Content Creation
 
