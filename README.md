@@ -257,6 +257,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [huangserva](https://github.com/huangserva/skill-prompt-generator): Generate and optimize AI portrait text-to-image prompts
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
+-   [wechat-official-account-ops](https://github.com/oaze-aigc/wechat-official-account-ops-skill): End-to-end WeChat Official Account operations in Muse — hotspot topics, original writing, licensed photos, layout and scheduled drafts; admin QR confirmation required before publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
 
 ### Product Usage

@@ -262,6 +262,7 @@ gh skill publish                                 # 校验并发布技能
 -   [huangserva](https://github.com/huangserva/skill-prompt-generator)：生成和优化 AI 人像文生图提示词
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill)： X 万粉大V 基于自己的推文制作的内容创作框架
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/)：从写作到发布的 AI 辅助公众号写作
+-   [wechat-official-account-ops](https://github.com/oaze-aigc/wechat-official-account-ops-skill)：在 Muse 中全链路托管微信公众号——热点选题、原创写稿、授权配图、排版与定时草稿，发表前需管理员扫码确认
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill)：把书、视频和播客蒸馏为可执行的 Agent Skills
 
 ### 产品使用
