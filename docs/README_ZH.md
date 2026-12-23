@@ -251,6 +251,7 @@ gh skill publish                                 # 校验并发布技能
 -   [archify](https://github.com/tt-a1i/archify)：生成可验证、可导出的架构图与流程图
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：面向 CAD、CAE 与 CAM 的工程技能库
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：跨平台桌面应用的原生体验设计指南
+-   [LoopPilot](https://github.com/tutict/LoopPilot)：零运行时多步任务执行控制 Skill，内置根因诊断、完工验证门、架构防腐化 ADR 与按需缩放的 Full Loop 治理模板
 
 
 ### 内容创作
