@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill): Deterministic Zi Wei Dou Shu 3-layer chart overlay and Yangzhai 64-hexagram calculation Skill, CLI, and zero-auth remote MCP server
 
 ## Security Audit
 
