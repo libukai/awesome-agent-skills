@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [agent-skills-pack](https://github.com/epistemedeus/agent-skills-pack): 25 zero-dependency Node 22 Agent Skills and unified CLI for MCP OAuth 2.1 preflight, x402 quotes, OpenAPI diffs, Stripe webhook audits, and Harbor 1.4 linting
 
 ### Content Creation
 
