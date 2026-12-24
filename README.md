@@ -151,6 +151,7 @@ gh skill publish                                 # Validate and publish a Skill
 - @libukai: [Agent Skills Introduction Slides](assets/docs/Agent%20Skills%20终极指南.pdf)
 - @Eze: [Agent Skills Ultimate Guide: Getting Started, Mastery, and Predictions](https://mp.weixin.qq.com/s/jUylk813LYbKw0sLiIttTQ)
 - @deeptoai: [Claude Agent Skills First Principles Deep Dive](https://skills.deeptoai.com/zh/docs/ai-ml/claude-agent-skills-first-principles-deep-dive)
+- [SKILL.md Generator & Team Guide (Alook)](https://alook.ai/tools/skill-md-generator) - Free client-side `SKILL.md` frontmatter builder and validator for Claude Code, Codex, and OpenCode, paired with a [team workflow guide](https://alook.ai/blog/claude-code-skills-team-guide).
 
 ### Video Tutorials
 
