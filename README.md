@@ -247,6 +247,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [agent-workbench-design](https://github.com/ryangucheng2022-sudo/agent-workbench-design): Enterprise agent workbench UX spec (L1/L2/L3), 7-state HITL contract, and static sandbox auditor
+-   [agent-runtime-governance](https://github.com/ryangucheng2022-sudo/agent-runtime-governance): Read-only AI agent runtime governance, PreToolUse security hooks, context probe, and token ledger
 
 ### Content Creation
 
@@ -266,6 +268,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit): Cross-platform Power BI CLI & skill for .pbix inspection, PBIP (TMDL+PBIR) dev, and IBCS/Star Schema gates
+-   [excel-recalc-gate](https://github.com/ryangucheng2022-sudo/excel-recalc-gate): Pre-delivery Excel QA suite with headless LibreOffice formula recalc, QC audit, and cell-level diff
 
 ### Other Types
 
