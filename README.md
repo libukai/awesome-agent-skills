@@ -242,6 +242,7 @@ gh skill publish                                 # Validate and publish a Skill
 ### Programming & Development
 
 -   [superpowers](https://github.com/obra/superpowers): Complete programming project workflow
+- [Nano-Empire-Ai/agent-skills](https://github.com/Nano-Empire-Ai/agent-skills) - Non-custodial verification skills for North American product recall screening (54,000+ CPSC/FDA/Health Canada records), Ed25519 deliverable verification gates, and federal RFP compliance shredding.
 -   [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design): Frontend design skills
 -   [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): More refined and personalized UI/UX design
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
