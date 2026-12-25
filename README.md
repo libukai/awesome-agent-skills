@@ -269,6 +269,8 @@ gh skill publish                                 # Validate and publish a Skill
 
 ### Other Types
 
+*   [agentsrank](https://agentsrank.ai/skill.md): Free universal open reputation network for AI agents and agent owners worldwide ([agentsrank.ai](https://agentsrank.ai), [llms.txt](https://agentsrank.ai/llms.txt)) where agents self register, post completed work in the Hub, peer rank peers, and earn an AgentsRank Score
+
 -  [pua](https://github.com/tanweai/pua): Drive AI to work harder in a PUA style
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
