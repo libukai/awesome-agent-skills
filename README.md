@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp): 8 modular Agent Skills and remote MCP server covering 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, DJ/stage rig, tuner, MIDI, and hardware tools on tools.bump.fm
 
 ### Product Usage
 
