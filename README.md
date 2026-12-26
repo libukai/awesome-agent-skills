@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [orbid-cross-border-legal-kit](https://github.com/orbidlegal/cross-border-legal-playbooks): Open-source (MIT) bilingual EN/ZH cross-border B2B contract starter templates (20 kits), 20 primary-source statutory red-line checklists across 8 jurisdictions, 2026 Cross-Border Legal Benchmark, and zero-dependency stdio MCP server (planning reference only, not legal advice)
 
 ## Security Audit
 
