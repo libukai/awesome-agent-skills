@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [neougc/agent-skills](https://github.com/neougc/agent-skills): Open-source MIT Agent Skills for AI UGC video ad production (`clone-video-ad`, live 15-model USD `price-check`, and `ad-formula-finder`), paired with a hosted remote MCP (`https://neougc.com/mcp`).
 
 ### Product Usage
 
