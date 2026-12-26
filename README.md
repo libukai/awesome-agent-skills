@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [zhitong-agent-plugins](https://github.com/HUHANWEN09/zhitong-agent-plugins): Content Distributor by ZHITONG skill & hosted MCP server for cross-posting to 15 social platforms via official APIs with `dryRun` validation ([app.xingyuzhitong.com](https://app.xingyuzhitong.com))
 
 ### Product Usage
 
