@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [orbid-cross-border-legal-kit](https://github.com/orbidlegal/cross-border-legal-playbooks)：开源（MIT）中英双语跨境 B2B 合同模板（20 套）、8 国法定红线核对清单（20 份，附官方立法来源）、2026 跨境法务基准数据及零依赖 stdio MCP 服务器（仅作规划参考，不构成法律意见）
 
 
 ## 安全审查
