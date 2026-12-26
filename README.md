@@ -266,6 +266,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [easy-seal](https://github.com/youyinian288/easy-seal-opensource/tree/main/skills/easy-seal): Generate 7-locale electronic seals, dynamic PDF stamps, 1:1 mm DXF engraving files, and local PDF stamping
 
 ### Other Types
 
