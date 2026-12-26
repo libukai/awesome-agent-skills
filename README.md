@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [shaouai-multi-protocol-api-kit](https://github.com/simonsxxs/shaouai-multi-protocol-api-kit): Zero-dependency Python CLI (`aiapio-kit`) and Agent Skill for configuring and verifying multi-protocol LLM gateways (`/v1/chat/completions`, `/v1/messages`, `/v1/responses`) and multimodal async video APIs
 
 ### Content Creation
 
