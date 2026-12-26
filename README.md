@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [ywiky](https://github.com/atukunare/Ywiky): Turn chat-pasted text and links into a verified, translated, searchable wiki knowledge base (zero dependencies, works with Claude Code, Codex, Cursor, and Hermes)
 
 ## Security Audit
 
