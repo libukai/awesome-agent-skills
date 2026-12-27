@@ -272,6 +272,7 @@ gh skill publish                                 # Validate and publish a Skill
 -  [pua](https://github.com/tanweai/pua): Drive AI to work harder in a PUA style
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
+-   [rankinpublic-agents](https://github.com/sonnet35/rankinpublic-agents): Submit startups and SaaS products to RankInPublic via a keyless Agent API (`POST https://rankinpublic.xyz/api/agent/submit`) with free dofollow backlink verification
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
 
 ## Security Audit
