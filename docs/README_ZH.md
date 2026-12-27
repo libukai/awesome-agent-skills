@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [parity-protein-design](https://github.com/paritysci/parity-mcp/tree/main/skills/parity-protein-design)：自动化多轮蛋白结合剂设计闭环，涵盖多模型交叉复折叠初筛、自动缓存、候选筛选排序与物理能量评估
 
 
 ## 安全审查
