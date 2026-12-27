@@ -247,6 +247,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [archify](https://github.com/tt-a1i/archify)：検証・エクスポート可能なアーキテクチャ図とフロー図
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：CAD、CAE、CAM 向け Agent Skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：クロスプラットフォーム・デスクトップアプリのネイティブ体験設計
+-   [pqc-radar](https://github.com/R7lab/pqc-radar/tree/main/skills/pqc-radar)：ゼロ依存の耐量子 TLS 1.3（ML-KEM）・SSH プローブ、CI ゲートおよび Agent Skill
 
 ### コンテンツ制作
 
