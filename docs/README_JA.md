@@ -273,6 +273,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：YC の視点から様々な起業アドバイスを提供
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：マーケティング能力を強化
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)：研究者のスキルを向上
+-   [parity-protein-design](https://github.com/paritysci/parity-mcp/tree/main/skills/parity-protein-design)：複数モデルでの高速構造検証・自動キャッシュ・候補選別・物理計算評価で自律型タンパク質バインダー設計を実行
 
 ## セキュリティ監査
 

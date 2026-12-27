@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [parity-protein-design](https://github.com/paritysci/parity-mcp/tree/main/skills/parity-protein-design): Autonomous multi-round protein binder design loop using fast orthogonal refold panels, caching, triage, and physics escalation
 
 ## Security Audit
 
