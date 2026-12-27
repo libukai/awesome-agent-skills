@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [pqc-radar](https://github.com/R7lab/pqc-radar/tree/main/skills/pqc-radar): Post-quantum TLS 1.3 (ML-KEM) & SSH wire prober, CI gate, and Agent Skill (zero-dep Python)
 
 ### Content Creation
 
