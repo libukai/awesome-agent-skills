@@ -251,6 +251,7 @@ gh skill publish                                 # 校验并发布技能
 -   [archify](https://github.com/tt-a1i/archify)：生成可验证、可导出的架构图与流程图
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：面向 CAD、CAE 与 CAM 的工程技能库
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：跨平台桌面应用的原生体验设计指南
+-   [pqc-radar](https://github.com/R7lab/pqc-radar/tree/main/skills/pqc-radar)：零依赖后量子 TLS 1.3（ML-KEM）与 SSH 协议审计、CI 门禁及 Agent Skill
 
 
 ### 内容创作
