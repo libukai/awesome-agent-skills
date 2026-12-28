@@ -258,7 +258,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill)：X のインフルエンサーが自身のツイートをもとに制作したコンテンツ制作フレームワーク
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/)：執筆から公開まで AI 支援の WeChat 記事作成
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill)：書籍、動画、ポッドキャストを実行可能な Agent Skills に蒸留
--   [anime-sakuga-restore](https://github.com/B1lli/anime-sakuga-restore): AI 动漫/作画视频精修流水线（7 类软焦分流、零闪烁超分、CIE LAB 锁色与 4 条防卡顿门禁）
+-   [anime-sakuga-restore](https://github.com/B1lli/anime-sakuga-restore)：AI 生成アニメ・作画動画の修復パイプライン（7分類ソフトフォーカス判定・フリッカーレス超解像・CIE LAB色ロック・4重フリーズ防止）
 
 ### 製品活用
 
