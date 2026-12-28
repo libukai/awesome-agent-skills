@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [anime-sakuga-restore](https://github.com/B1lli/anime-sakuga-restore): Restore AI anime & sakuga videos with 7-class soft-focus triage, zero-flicker SR, CIE LAB color lock, and 4 temporal freeze guards
 
 ### Product Usage
 
