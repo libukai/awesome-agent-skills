@@ -273,6 +273,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：YC の視点から様々な起業アドバイスを提供
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：マーケティング能力を強化
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)：研究者のスキルを向上
+-   [us-llc-5472-compliance](https://github.com/xq002011-cpu/us-llc-5472-mcp)：グローバル創業者向けの米国 LLC 設立、IRS Form 5472、FinCEN BOI、W-8BEN/W-9、銀行 KYC コンプライアンス計算スキル
 
 ## セキュリティ監査
 
