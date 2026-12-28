@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [us-llc-5472-compliance](https://github.com/xq002011-cpu/us-llc-5472-mcp): Deterministic US LLC, IRS Form 5472, FinCEN BOI, W-8BEN vs W-9, and banking KYC compliance for global founders
 
 ## Security Audit
 

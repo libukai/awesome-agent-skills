@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [us-llc-5472-compliance](https://github.com/xq002011-cpu/us-llc-5472-mcp)：面向跨境与独立创始人的美国 LLC 注册、IRS Form 5472、FinCEN BOI、W-8BEN/W-9 与银行 KYC 合规计算技能
 
 
 ## 安全审查
