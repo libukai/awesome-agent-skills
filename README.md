@@ -265,6 +265,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [notebooklm](https://github.com/teng-lin/notebooklm-py): Control NotebookLM
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
+-   [EchoBack](https://github.com/haikuist/EchoBack): Makes corrections stick — human-approved correction rules with deterministic retrieval and zero extra LLM calls, so an agent never needs correcting twice
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
 
 ### Other Types
