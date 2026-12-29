@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [nj-studio](https://github.com/nikhiljangid120/nj-studio): Build vertical videos and interactive product tours with Remotion, OpenGL, FFmpeg, timed stereo SFX, word-aligned captions, and 15 agent skills
 
 ### Product Usage
 
