@@ -274,6 +274,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
 
+- [StephanBaum/skillvault-free-skills](https://github.com/StephanBaum/skillvault-free-skills): 18 free MIT-licensed open-standard `SKILL.md` skills with deterministic zero-dependency Node.js scripts (Meta/TikTok Ad Spy, EU/US KYB, AI Copy Humanizer, Scope Lock Triage, Academic Prose & Citation Auditors, Blood Lang & Payload CMS). Install via `npx skills add StephanBaum/skillvault-free-skills`.
+
 ## Security Audit
 
 Skills are not passive documentation: descriptions influence discovery, instructions change agent behavior, and scripts may access files, networks, credentials, and external accounts. Review six layers of risk: provenance, content, dependencies, permissions, runtime, and updates.
