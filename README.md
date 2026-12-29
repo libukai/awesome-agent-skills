@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [a-share-smallcap-advisor](https://github.com/Chen7514/a-share-smallcap-advisor): Zero-API-key China A-share risk-control analysis skill & zero-dependency MCP server (HS300 3-tier regime filter, 6 strategy styles, 4-quarter fundamental audit, fee-aware paper-trading journal)
 
 ## Security Audit
 
