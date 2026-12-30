@@ -266,6 +266,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [chargebackdesk](https://github.com/dheerajitbhu/chargebackdesk-plugin): Stripe chargeback and dispute workflow — inspect disputes, gather evidence from your own records, and review responses
 
 ### Other Types
 
