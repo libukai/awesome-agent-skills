@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [gikyapi-skills](https://github.com/GikyAPI/gikyapi-skills): 26 MIT-licensed generative media agent skills (Seedance 2.5, Kling 4.0, Sora 2, Veo 3.1, Nano Banana 3, Suno) powered by Giky API (`https://gikyapi.com`)
 
 ### Content Creation
 
