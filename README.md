@@ -261,6 +261,7 @@ gh skill publish                                 # Validate and publish a Skill
 
 ### Product Usage
 
+-   **[Synter Ads Plugin & Skills](https://github.com/Synter-Media-AI/plugin)**: 206 MIT-licensed paid media and marketing analytics Agent Skills plus 120 read-only MCP tools across 30+ ad platforms (Google Ads, Meta, LinkedIn, Reddit, TikTok, X, Amazon), GA4, Shopify, and CRMs
 -   [wps](https://github.com/wpsnote/wpsnote-skills): Control WPS office software
 -   [notebooklm](https://github.com/teng-lin/notebooklm-py): Control NotebookLM
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
