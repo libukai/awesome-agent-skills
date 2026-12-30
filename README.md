@@ -241,6 +241,7 @@ gh skill publish                                 # Validate and publish a Skill
 
 ### Programming & Development
 
+- **[blackice-skills](https://github.com/MoonlightClarity/blackice-skills)** - 156 portable reasoning, verification, root-cause debugging, research, and first-principles (`fp-*`) Agent Skills exported from [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) (`v3.0.28`, Apache-2.0) with full version provenance (`PROVENANCE.json`). Install via `npx skills add MoonlightClarity/blackice-skills`.
 -   [superpowers](https://github.com/obra/superpowers): Complete programming project workflow
 -   [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design): Frontend design skills
 -   [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): More refined and personalized UI/UX design
