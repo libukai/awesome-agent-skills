@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [referry-remote-jobs](https://github.com/QuinnH496/referry-skills/tree/main/skills/referry-remote-jobs): Search 1,400+ live verified remote & AI jobs and 2026 hourly pay benchmarks (free, zero-auth MCP + CLI)
 
 ## Security Audit
 
