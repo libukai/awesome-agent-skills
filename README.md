@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [seedvideo-api](https://github.com/zuozhu625/seedvideo-agent-kit): AI video & native 4K image generation Skill (`SKILL.md`) + stdio MCP server (`uvx seedvideo-mcp`) covering 13 models (Seedance 2.6, MAGI-2 1080P, Kling 4.5 Pro, PixVerse V7, Hailuo H3, Image 2.6 4K)
 
 ### Product Usage
 
