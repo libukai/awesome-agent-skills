@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [electrical-skills](https://github.com/hsinbsj/electrical-skills): Industrial electrical skills for VFD fault-code lookup, servo/motion troubleshooting, motor control, cable sizing, and plant safety red lines
 
 ## Security Audit
 
