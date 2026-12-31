@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [everylandmark](https://github.com/AlbertAZ1992/every-landmark): Discover city landmarks and build editable dual-LOD low-poly 3D GLB models (`near.glb` & `far.glb`) with a zero-dependency Node.js 22 builder and rights-review ledger (includes 42 reviewed models across 31 cities)
 
 ### Product Usage
 
