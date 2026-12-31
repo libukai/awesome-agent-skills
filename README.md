@@ -266,6 +266,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [t3code-quota-panel](https://github.com/lxwxy62-design/t3code-quota-panel): Cross-platform T3 Code quota & multi-relay balance panel with bilingual `t3-quota` Agent Skill
 
 ### Other Types
 
