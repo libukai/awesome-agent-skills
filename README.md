@@ -266,6 +266,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [warerushai](https://github.com/gastom1987-prog/WareRushAI-Public): Official OAuth 2.1 MCP server (`com.warerushai/warerushai`) & skill for <200ms WMS stock audits, 30+ webshops, 165 Mirakl marketplaces, and 60+ EU couriers
 
 ### Other Types
 
