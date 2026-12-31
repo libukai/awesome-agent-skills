@@ -278,6 +278,7 @@ gh skill publish                                 # 校验并发布技能
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)：使用 YC 的视角提供各种创业建议
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills)：强化市场营销的能力
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)： 提升科研工作者的技能
+-   [electrical-skills](https://github.com/hsinbsj/electrical-skills)：工业电气维修技能集（变频器 15 品牌故障码速查、伺服/运动控制排障、电机控制、电缆选型与工厂安全红线等 10 个技能，MIT）
 
 
 ## 安全审查
