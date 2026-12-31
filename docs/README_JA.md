@@ -266,6 +266,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [n8n](https://github.com/czlonkowski/n8n-skills)：n8n ワークフローを作成
 -   [threejs](https://github.com/cloudai-x/threejs-skills)：Three.js プロジェクト開発を支援
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage)：複数の Agent ホスト間でローカル Skills を管理
+-   [icosia](https://github.com/icosia-ai/skills)：API・LiveKit Agents・MCP 経由で 1080p リアルタイム対話 AI アバターを駆動
 
 ### その他
 
