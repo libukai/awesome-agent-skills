@@ -285,6 +285,7 @@ For an initial scan, use [Cisco AI Defense Skill Scanner](https://github.com/cis
 ## Create Skills
 
 While you can directly install skills created by others through skill marketplaces, to improve skill fit and personalization, it is strongly recommended to create your own skills as needed, or fine-tune others' skills.
+- [SameFont AI Image Text Edit Planner](https://github.com/windycylind/samefont-ai-mcp/tree/main/skills/image-text-edit-planner) - Plan compliant same-font image text edits, credit estimates, and zero-upload local privacy redactions via [SameFont AI](https://samefontai.com) Remote MCP.
 
 ### Design Principles
 
