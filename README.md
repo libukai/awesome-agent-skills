@@ -273,6 +273,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
+-   [OnPlusOne Skills](https://github.com/raghavraja5-ops/onplusone-skills): Open-source MIT SKILL.md library of 22 skills for Founder's Office, EIR, and 0-to-1 GTM operators.
 
 ## Security Audit
 
