@@ -248,6 +248,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
 
+- [FreeKitHub](https://github.com/richardor/freekithub-skill) - 22 zero-dependency MCP tools (`https://freekithub.com/mcp` + local stdio) for JSON/CSV/JWT/diff, JSON i18n & SRT/VTT batch translation, and placeholder validation, plus privacy-first routing across 80 browser tools in 19 languages.
+
 ### Content Creation
 
 -   [baoyu-skills](https://github.com/JimLiu/baoyu-skills): Baoyu's personal Skills collection, including WeChat article writing, PPT creation, etc.
