@@ -262,6 +262,7 @@ gh skill publish                                 # Validate and publish a Skill
 ### Product Usage
 
 -   [wps](https://github.com/wpsnote/wpsnote-skills): Control WPS office software
+-   [agentpulse-office-mcp](https://github.com/lang-d/agentpulse-office-mcp): Zero-dependency local MCP server and skill generating editable .pptx, safe .xlsx, Word .docx with OMML math, API specs, and data dictionaries
 -   [notebooklm](https://github.com/teng-lin/notebooklm-py): Control NotebookLM
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
