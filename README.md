@@ -247,6 +247,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [archify](https://github.com/tt-a1i/archify): Verifiable, exportable architecture and workflow diagrams
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
+-   [pcb3d-agent](https://github.com/StanleyChanH/pcb3d-agent): Evidence-gated PCB and 3D-printed enclosure design skills for coding agents (LCEDA/EasyEDA Pro CLI, 9 independent verification gates)
 
 ### Content Creation
 

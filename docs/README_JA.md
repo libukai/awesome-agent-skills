@@ -247,6 +247,7 @@ gh skill publish                                 # Skill を検証して公開
 -   [archify](https://github.com/tt-a1i/archify)：検証・エクスポート可能なアーキテクチャ図とフロー図
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad)：CAD、CAE、CAM 向け Agent Skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill)：クロスプラットフォーム・デスクトップアプリのネイティブ体験設計
+-   [pcb3d-agent](https://github.com/StanleyChanH/pcb3d-agent)：コーディングエージェント向けの根拠ゲート付き PCB・3D プリント筐体設計スキル（LCEDA/EasyEDA Pro CLI、9 つの独立検証ゲート）
 
 ### コンテンツ制作
 
