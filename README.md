@@ -266,6 +266,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [n8n](https://github.com/czlonkowski/n8n-skills): Create n8n workflows
 -   [threejs](https://github.com/cloudai-x/threejs-skills): Assist with Three.js development
 -   [skills-manage](https://github.com/iamzhihuix/skills-manage): Manage local Skills across multiple agent hosts
+-   [formpine](https://github.com/qiayanai/formpine): Publish registration forms and generate QR codes
+-   [chatpine](https://github.com/qiayanai/chatpine): Manage a support knowledge base and embed a chat widget
 
 ### Other Types
 
