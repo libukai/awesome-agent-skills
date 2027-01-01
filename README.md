@@ -248,6 +248,8 @@ gh skill publish                                 # Validate and publish a Skill
 -   [text-to-cad](https://github.com/earthtojake/text-to-cad): CAD, CAE, and CAM agent skills
 -   [native-feel-skill](https://github.com/yetone/native-feel-skill): Native-feeling cross-platform desktop app guidance
 
+-   [FlagOS Skills](https://github.com/flagos-ai/skills): Multi-chip AI software stack skills for model deployment, kernel generation, migration and verification
+
 ### Content Creation
 
 -   [baoyu-skills](https://github.com/JimLiu/baoyu-skills): Baoyu's personal Skills collection, including WeChat article writing, PPT creation, etc.
