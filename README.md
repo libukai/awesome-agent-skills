@@ -258,6 +258,7 @@ gh skill publish                                 # Validate and publish a Skill
 -   [dontbesilent](https://github.com/dontbesilent2025/dbskill): Content creation framework by an X influencer based on their own tweets
 -   [seekjourney](https://github.com/geekjourneyx/md2wechat-skill/): AI-assisted WeChat article writing from drafting to publishing
 -   [cangjie-skill](https://github.com/kangarooking/cangjie-skill): Distill books, videos, and podcasts into executable Agent Skills
+-   [anti-ai-pyramid](https://github.com/huanweide/anti-ai-pyramid): Zero-dependency 5-layer Chinese anti-AI writing engine & Agent Skill with O(N) Aho-Corasick, zlib BPC/NCD, voice diff-guard, and SARIF 2.1.0
 
 ### Product Usage
 
