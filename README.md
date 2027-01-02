@@ -270,6 +270,7 @@ gh skill publish                                 # Validate and publish a Skill
 ### Other Types
 
 -  [pua](https://github.com/tanweai/pua): Drive AI to work harder in a PUA style
+- [persona-pack](https://github.com/Artificial-Persona/persona-pack) - MIT zero-dependency CLI to preview, install, and check shared project `SKILL.md` packs across Claude Code and Codex without drift.
 -   [office-hours](https://github.com/garrytan/gstack/tree/main/office-hours): Provide startup advice from a YC perspective
 -   [marketingskills](https://github.com/coreyhaines31/marketingskills): Enhance marketing capabilities
 -   [scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills): Improve skills for researchers
